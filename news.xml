@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<newslist>
+
+<news>
+<title>Technology News</title>
+<category>Technology</category>
+<content>New AI technology released in 2026.</content>
+</news>
+
+<news>
+<title>Sports Update</title>
+<category>Sports</category>
+<content>India won the cricket match.</content>
+</news>
+
+</newslist>

@@ -1,0 +1,22 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+h1{
+background:#333;
+color:white;
+padding:15px;
+}
+
+#newsDisplay{
+width:70%;
+margin:auto;
+background:white;
+padding:20px;
+}
+
+h2{
+color:#0066cc;
+}
