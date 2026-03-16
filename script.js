@@ -42,3 +42,20 @@ output += "<hr>";
 document.getElementById("newsDisplay").innerHTML = output;
 
 }
+function addNews() {
+
+var title = document.getElementById("title").value;
+var category = document.getElementById("category").value;
+var content = document.getElementById("content").value;
+
+if(title=="" || category=="" || content==""){
+alert("Please fill all fields");
+return;
+}
+
+alert("News Published Successfully!");
+
+// Redirect to home page
+window.location.href = "index.html";
+
+}
